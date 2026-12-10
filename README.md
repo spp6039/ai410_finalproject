@@ -80,4 +80,4 @@ Both download automatically from Hugging Face the first time a notebook runs. No
 - Qwen2.5 (Qwen Team, Alibaba), via Hugging Face.
 - WikiText-2 (Merity et al., 2016), via Hugging Face.
 - PyTorch, Hugging Face Transformers and Datasets, pandas, matplotlib.
-- AI assistance: the quantizer, evaluation and figure code was written by me with some help from Claude (Anthropic), and AI was used to helpe clean up and organize the code and repository. I designed the experiment and the window investigation, ran all experiments, validated the code with the checks above, and interpreted the results.
+- AI assistance: the quantizer, evaluation and figure code was written by me with some help from Claude (Anthropic), and AI was used to help clean up and organize the code and repository. I designed the experiment and the window investigation, ran all experiments, validated the code with the checks above, and interpreted the results.
