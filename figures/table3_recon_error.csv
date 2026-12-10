@@ -1,0 +1,5 @@
+tensor,axis,2,4,8
+key,channel,0.1741,0.0345,0.002
+key,token,0.4863,0.0968,0.0056
+value,channel,0.3599,0.0717,0.0042
+value,token,0.4351,0.0863,0.0051

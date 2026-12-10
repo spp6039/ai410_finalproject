@@ -1,0 +1,14 @@
+configuration,keys,values,bits,mean_NLL,perplexity,dNLL_mean,dNLL_sd,dNLL_95CI
+FP16 baseline,-,-,16,2.4527,11.6202,0.0,0.0,0.0
+"KIVI (K channel, V token)",channel,token,2,2.6457,14.0934,0.193,0.0801,0.0222
+Both per channel,channel,channel,2,2.7397,15.4818,0.2869,0.0924,0.0256
+"Flipped (K token, V channel)",token,channel,2,4.9644,143.223,2.5117,0.5132,0.1423
+Both per token,token,token,2,5.0455,155.3188,2.5927,0.5917,0.164
+"KIVI (K channel, V token)",channel,token,4,2.4593,11.6969,0.0066,0.0095,0.0026
+Both per channel,channel,channel,4,2.4619,11.7266,0.0091,0.0122,0.0034
+"Flipped (K token, V channel)",token,channel,4,2.8986,18.1492,0.4459,0.2489,0.069
+Both per token,token,token,4,2.9151,18.4506,0.4624,0.2575,0.0714
+"KIVI (K channel, V token)",channel,token,8,2.453,11.6227,0.0002,0.001,0.0003
+Both per channel,channel,channel,8,2.4529,11.6221,0.0002,0.0012,0.0003
+"Flipped (K token, V channel)",token,channel,8,2.4541,11.636,0.0014,0.0072,0.002
+Both per token,token,token,8,2.454,11.6349,0.0013,0.007,0.0019

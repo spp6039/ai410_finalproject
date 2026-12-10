@@ -1,0 +1,14 @@
+run,bits,keys,values,mean_NLL,perplexity,dNLL_mean,dNLL_sd,sec_per_chunk,sec_sd,run_minutes,peak_mem_GB
+baseline,16,-,-,2.4527,11.62,0.0,0.0,4.36,1.36,3.6,1.49
+KIVI_2bit,2,channel,token,2.6457,14.09,0.193,0.0801,4.28,0.34,3.6,1.49
+both_token_2bit,2,token,token,5.0455,155.32,2.5927,0.5917,4.3,0.35,3.6,1.49
+both_channel_2bit,2,channel,channel,2.7397,15.48,0.2869,0.0924,4.29,0.34,3.6,1.49
+flipped_2bit,2,token,channel,4.9644,143.22,2.5117,0.5132,4.3,0.38,3.6,1.49
+KIVI_4bit,4,channel,token,2.4593,11.7,0.0066,0.0095,4.36,0.37,3.6,1.49
+both_token_4bit,4,token,token,2.9151,18.45,0.4624,0.2575,4.34,0.37,3.6,1.49
+both_channel_4bit,4,channel,channel,2.4619,11.73,0.0091,0.0122,4.33,0.37,3.6,1.49
+flipped_4bit,4,token,channel,2.8986,18.15,0.4459,0.2489,4.27,0.36,3.6,1.49
+KIVI_8bit,8,channel,token,2.453,11.62,0.0002,0.001,4.27,0.34,3.6,1.49
+both_token_8bit,8,token,token,2.454,11.63,0.0013,0.007,4.39,0.38,3.7,1.49
+both_channel_8bit,8,channel,channel,2.4529,11.62,0.0002,0.0012,4.2,0.34,3.5,1.49
+flipped_8bit,8,token,channel,2.4541,11.64,0.0014,0.0072,4.27,0.38,3.6,1.49

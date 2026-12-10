@@ -1,0 +1,9 @@
+{
+  "gpu": "Tesla T4",
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "datasets": "4.8.5",
+  "model": "Qwen/Qwen2.5-0.5B",
+  "dtype": "float16"
+}

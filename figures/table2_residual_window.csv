@@ -1,0 +1,13 @@
+configuration,R,est_cache_MB,compression_vs_fp16,dNLL_mean,dNLL_sd,dNLL_95CI
+"KIVI (K channel, V token)",32,2.6703,5.0043,0.193,0.0801,0.0222
+Both per channel,32,2.6703,5.0043,0.2869,0.0924,0.0256
+"Flipped (K token, V channel)",32,2.6703,5.0043,2.5117,0.5132,0.1423
+Both per token,32,2.6703,5.0043,2.5927,0.5917,0.164
+"KIVI (K channel, V token)",128,3.6288,3.6825,0.1521,0.0728,0.0202
+Both per channel,128,3.6288,3.6825,0.2605,0.0863,0.0239
+"Flipped (K token, V channel)",128,3.6288,3.6825,1.9997,0.4771,0.1322
+Both per token,128,3.6288,3.6825,2.0747,0.5642,0.1564
+"KIVI (K channel, V token)",512,7.4627,1.7907,0.1396,0.0885,0.0245
+Both per channel,512,7.4627,1.7907,0.2608,0.1016,0.0282
+"Flipped (K token, V channel)",512,7.4627,1.7907,1.5348,0.454,0.1258
+Both per token,512,7.4627,1.7907,1.4632,0.4456,0.1235

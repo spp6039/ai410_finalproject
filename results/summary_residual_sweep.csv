@@ -1,0 +1,13 @@
+config,keys,values,R,est_cache_MB,mean_NLL,perplexity,dNLL_mean,dNLL_sd,sec_per_chunk
+KIVI,channel,token,32,2.67,2.6457,14.09,0.193,0.0801,4.13
+both_token,token,token,32,2.67,5.0455,155.32,2.5927,0.5917,4.17
+both_channel,channel,channel,32,2.67,2.7397,15.48,0.2869,0.0924,4.14
+flipped,token,channel,32,2.67,4.9644,143.22,2.5117,0.5132,4.08
+KIVI,channel,token,128,3.63,2.6048,13.53,0.1521,0.0728,4.04
+both_token,token,token,128,3.63,4.5275,92.52,2.0747,0.5642,4.05
+both_channel,channel,channel,128,3.63,2.7132,15.08,0.2605,0.0863,4.03
+flipped,token,channel,128,3.63,4.4525,85.84,1.9997,0.4771,3.99
+KIVI,channel,token,512,7.46,2.5923,13.36,0.1396,0.0885,3.89
+both_token,token,token,512,7.46,3.9159,50.2,1.4632,0.4456,3.81
+both_channel,channel,channel,512,7.46,2.7136,15.08,0.2608,0.1016,3.86
+flipped,token,channel,512,7.46,3.9876,53.92,1.5348,0.454,3.84

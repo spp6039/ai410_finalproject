@@ -1,0 +1,5 @@
+setting,est_cache_MB,compression,measured_peak_GPU_GB
+FP16 baseline,13.36,1.0,1.49
+"8-bit, R = 32",7.61,1.76,1.49
+"4-bit, R = 32",4.32,3.1,1.49
+"2-bit, R = 32",2.67,5.0,1.49
